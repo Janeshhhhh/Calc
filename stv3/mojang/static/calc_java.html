@@ -1,0 +1,72 @@
+<html>
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+
+<body>
+    <header>
+        <h2>CALCULATOR</h2>
+    </header>
+
+    <script>
+        function Numbers(x) {
+        document.getElementById('display').value += x;
+            }
+
+        function Operator(y) {
+        document.getElementById('display').value += y;
+            }
+
+        function AC() {
+        document.getElementById('display').value = '';
+            }
+
+        function result() {
+        var expr = document.getElementById('display').value;
+        document.getElementById('display').value = eval(expr);
+            }
+    </script>
+
+    <div class="full-calculator">
+        <div class="calculator">
+            <input type="text" id="display" readonly>
+
+        <div class="buttons">
+
+        <button class="clear" onclick="AC()">C</button>
+        <button class="clear" onclick="AC()">DEL</button>
+        <button class="operator" onclick="Operator('%')">%</button>
+        <button class="operator" onclick="Operator('/')">&divide;</button>
+
+        <button onclick="Numbers('7')">7</button>
+        <button onclick="Numbers('8')">8</button>
+        <button onclick="Numbers('9')">9</button>
+        <button class="operator" onclick="Operator('*')">&times;</button>
+
+        <button onclick="Numbers('4')">4</button>
+        <button onclick="Numbers('5')">5</button>
+        <button onclick="Numbers('6')">6</button>
+        <button class="operator" onclick="Operator('+')">+</button>
+
+        <button onclick="Numbers('1')">1</button>
+        <button onclick="Numbers('2')">2</button>
+        <button onclick="Numbers('3')">3</button>
+        <button class="operator" onclick="Operator('-')">&minus;</button>
+
+        <button onclick="Numbers('.')">.</button>
+        <button onclick="Numbers('0')">0</button>
+        <button onclick="Numbers('00')">00</button>
+        <button class="equal" onclick="result()">=</button>
+
+        </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <h3>&copy; Janesh M (26017589)</h3>
+    </footer>
+
+</body>
+</html>
